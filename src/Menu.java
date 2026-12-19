@@ -72,7 +72,7 @@ public class Menu {
             return;
         }
 
-        Veterinario veterinario = escolher("Veterinários", clinica.consultarVeterinarios(), v -> " nome" + v.getNome() + " | CRMV" + v.getCRMV());
+        Veterinario veterinario = escolher("Veterinários", clinica.consultarVeterinarios(), v -> " nome: " + v.getNome() + " | CRMV: " + v.getCRMV());
         if (veterinario == null) {
             return;
         }
@@ -112,6 +112,7 @@ public class Menu {
         System.out.println("\n=== Cancelar consulta ===");
 
         Consulta consulta = escolher("Consultas", clinica.consultarConsultas(), this::descreverConsulta);
+
         if (consulta == null) {
             return;
         }
@@ -139,7 +140,7 @@ public class Menu {
     private void iniciarConsultaAgenda() {
         System.out.println("\n=== Agenda diária ===");
 
-        Veterinario veterinario = escolher("Veterinários", clinica.consultarVeterinarios(), v -> "nome" + v.getNome() + " | CRMV" + v.getCRMV());
+        Veterinario veterinario = escolher("Veterinários", clinica.consultarVeterinarios(), v -> "nome: " + v.getNome() + " | CRMV: " + v.getCRMV());
         if (veterinario == null) {
             return;
         }
@@ -159,7 +160,7 @@ public class Menu {
     private void iniciarRegistroConsulta() {
         System.out.println("\n=== Registrar consulta como realizada ===");
 
-        Veterinario veterinario = escolher("Veterinários", clinica.consultarVeterinarios(),  v -> "nome" + v.getNome() + " | CRMV");
+        Veterinario veterinario = escolher("Veterinários", clinica.consultarVeterinarios(),  v -> "nome: " + v.getNome() + " | CRMV: " + v.getCRMV());
         if (veterinario == null) {
             return;
         }
